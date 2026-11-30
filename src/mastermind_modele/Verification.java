@@ -14,6 +14,8 @@ public class Verification {
         System.out.println(Combinaison.estValide("r b r v")); // true
         System.out.println(Combinaison.estValide("RBR"));     // false
         System.out.println(Combinaison.estValide("RBRX"));    // false
+
+        Resultat r = Evaluateur.evaluer(new Combinaison("RBRV"), new Combinaison("BRRR"));
+        System.out.println(r.getBienPlaces() + " BP, " + r.getMalPlaces() + " MP");
     }
 }
-
