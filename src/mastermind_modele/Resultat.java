@@ -8,8 +8,10 @@ package mastermind_modele;
  *
  * @author ninaarnaud
  */
+
 public class Resultat {
-  private final int bienPlaces;
+
+    private final int bienPlaces;
     private final int malPlaces;
 
     public Resultat(int bienPlaces, int malPlaces) {
